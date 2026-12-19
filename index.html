@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,14 +11,14 @@
 
 <style>
 :root{
-  --cream:#f3ede4;
-  --paper:#faf7f1;
-  --sage:#c3cda9;
-  --sage-dark:#78836b;
-  --olive:#34392e;
-  --ink:#24231f;
-  --muted:#77736b;
-  --line:rgba(60,57,48,.17);
+  --cream:#DCEAF5;
+  --paper:#FFFFFF;
+  --sage:#B8D5EA;
+  --sage-dark:#456F94;
+  --olive:#122B49;
+  --ink:#122B49;
+  --muted:#63778A;
+  --line:rgba(18,43,73,.17);
 }
 
 *{box-sizing:border-box}
@@ -112,7 +113,7 @@ header{
   inset:-90px calc((88vw - 100vw)/2) 0;
   z-index:-2;
   background:
-    linear-gradient(90deg,rgba(243,237,228,.12),rgba(243,237,228,.05)),
+    linear-gradient(90deg,rgba(220,234,245,.12),rgba(220,234,245,.05)),
     url('assets/portfolio-bg.png') center center/cover no-repeat;
 }
 
@@ -142,7 +143,7 @@ header{
 }
 
 .hero-copy p{
-  color:#6f6a61;
+  color:#63778A;
   max-width:480px;
   font-size:15px;
 }
@@ -185,7 +186,7 @@ header{
   overflow:hidden;
   border-radius:230px 230px 8px 8px;
   position:relative;
-  box-shadow:0 20px 60px rgba(55,45,30,.12);
+  box-shadow:0 20px 60px rgba(18,43,73,.12);
 }
 
 .portrait img{
@@ -285,7 +286,7 @@ section{
 
 .about-text{
   font:normal 21px/1.9 'Playfair Display',serif;
-  color:#42483a;
+  color:#263F58;
 }
 
 .about-details{
@@ -296,7 +297,7 @@ section{
 
 .fact{
   padding:0 0 15px;
-  border-bottom:1px solid rgba(40,45,32,.2);
+  border-bottom:1px solid rgba(18,43,73,.2);
 }
 
 .fact small{
@@ -304,7 +305,7 @@ section{
   font-size:10px;
   text-transform:uppercase;
   letter-spacing:2px;
-  color:#666e59;
+  color:#456F94;
 }
 
 .fact strong{
@@ -385,7 +386,7 @@ section{
 /* EDUCATION */
 
 #education{
-  background:#e1e5d5;
+  background:#DCEAF5;
   margin:0 calc((88vw - 100vw)/2);
   padding-left:calc((100vw - 88vw)/2);
   padding-right:calc((100vw - 88vw)/2);
@@ -393,15 +394,15 @@ section{
 
 .education-card{
   padding:35px;
-  background:rgba(255,255,255,.32);
-  border:1px solid rgba(70,75,55,.15);
+  background:rgba(255,255,255,.55);
+  border:1px solid rgba(18,43,73,.15);
   max-width:750px;
   transition:transform .4s,background .4s;
 }
 
 .education-card:hover{
   transform:translateY(-7px);
-  background:rgba(255,255,255,.55);
+  background:rgba(255,255,255,.8);
 }
 
 .education-card h3{
@@ -433,11 +434,11 @@ section{
 }
 
 .tag{
-  border:1px solid #d8d5c9;
+  border:1px solid #C5D7E5;
   padding:10px 16px;
   border-radius:30px;
   font-size:12px;
-  color:#55594c;
+  color:#294967;
   transition:.3s;
 }
 
@@ -485,12 +486,12 @@ section{
   margin:10px 0;
 }
 
-.contact-inner p{color:#d1d2c5}
+.contact-inner p{color:#DCEAF5}
 
 .contact-links a{
   display:block;
   margin:15px 0;
-  border-bottom:1px solid #777c6c;
+  border-bottom:1px solid #7893AA;
   padding-bottom:5px;
   font-size:14px;
   transition:color .3s;
@@ -598,7 +599,6 @@ footer{
 }
 </style>
 </head>
-
 <body>
 <div class="wrap">
 
@@ -621,8 +621,6 @@ footer{
 </header>
 
 <main>
-
-<!-- HERO -->
 
 <div class="hero">
 
@@ -840,14 +838,11 @@ footer{
       <h3 class="subheading" data-i="skills">Professional skills</h3>
 
       <div class="taglist">
-        <span class="tag" data-i="sk1">Sales & negotiation</span>
-        <span class="tag" data-i="sk2">Customer needs analysis</span>
-        <span class="tag" data-i="sk3">Client relationships</span>
-        <span class="tag" data-i="sk4">Cold calling</span>
-        <span class="tag" data-i="sk5">Product presentation</span>
-        <span class="tag" data-i="sk6">Objection handling</span>
-        <span class="tag" data-i="sk7">Rental coordination</span>
-        <span class="tag" data-i="sk8">Teamwork</span>
+        <span class="tag" data-i="sk1">Shopify</span>
+        <span class="tag" data-i="sk2">GitHub</span>
+        <span class="tag" data-i="sk3">AI Video & Animation Creation</span>
+        <span class="tag" data-i="sk4">Vibe Coding</span>
+        <span class="tag" data-i="sk5">HTML / CSS</span>
       </div>
 
       <h3 class="subheading quality-heading" data-i="qualities">
@@ -895,7 +890,7 @@ footer{
   <div class="contact-inner">
 
     <div class="reveal left">
-      <div class="eyebrow" style="color:#c3cda9" data-i="getInTouch">
+      <div class="eyebrow" style="color:#B8D5EA" data-i="getInTouch">
         Get in touch
       </div>
 
@@ -966,10 +961,11 @@ educationTitle:"Education",degree:"Primary Education",
 university:"Armenian State Pedagogical University",
 skillsLabel:"What I bring",
 skillsTitle:"Skills & Languages",skills:"Professional skills",
-sk1:"Sales & negotiation",sk2:"Customer needs analysis",
-sk3:"Client relationships",sk4:"Cold calling",
-sk5:"Product presentation",sk6:"Objection handling",
-sk7:"Rental coordination",sk8:"Teamwork",
+sk1:"Shopify — Online store design and management.",
+sk2:"GitHub — Project creation, management and tracking.",
+sk3:"AI Video & Animation Creation — Creating videos and animations using AI tools.",
+sk4:"Vibe Coding — Creating and improving code with AI tools.",
+sk5:"HTML / CSS — Website structure and design customization.",
 qualities:"Personal qualities",
 q1:"Communicative",q2:"Responsible",q3:"Proactive",
 q4:"Goal-oriented",q5:"Quick learner",
@@ -1023,13 +1019,11 @@ university:"Հայաստանի պետական մանկավարժական համ�
 skillsLabel:"Իմ կարողությունները",
 skillsTitle:"Հմտություններ և լեզուներ",
 skills:"Մասնագիտական հմտություններ",
-sk1:"Վաճառք և բանակցություններ",
-sk2:"Հաճախորդի կարիքների բացահայտում",
-sk3:"Հաճախորդների հետ վստահելի կապ",
-sk4:"Սառը զանգեր",sk5:"Ապրանքի ներկայացում",
-sk6:"Առարկությունների մշակում",
-sk7:"Վարձակալության գործընթացի կազմակերպում",
-sk8:"Թիմային աշխատանք",
+sk1:"Shopify — Առցանց խանութի ձևավորում և կառավարում։",
+sk2:"GitHub — Նախագծերի ստեղծում, կառավարում և վերահսկում։",
+sk3:"AI Video & Animation Creation — Տեսանյութերի և անիմացիաների ստեղծում AI գործիքների միջոցով։",
+sk4:"Vibe Coding — Կոդի ստեղծում և կատարելագործում AI գործիքների միջոցով։",
+sk5:"HTML / CSS — Կայքերի կառուցվածքի և դիզայնի փոփոխություններ։",
 qualities:"Անձնային որակներ",
 q1:"Շփվող",q2:"Պատասխանատու",q3:"Նախաձեռնող",
 q4:"Նպատակասլաց",q5:"Արագ սովորող",
