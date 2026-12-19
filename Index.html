@@ -1,1 +1,688 @@
 
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b24">
+  <title>Նոր Հայելի | Nor Hayeli</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Armenian:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --green: #102b24;
+      --green2: #1c4035;
+      --wine: #6d2638;
+      --gold: #d5b36b;
+      --cream: #f6f0e5;
+      --white: #fffdf8;
+      --muted: #c9c5b9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--green);
+      color: var(--cream);
+      font-family: 'Manrope', sans-serif;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 25px 0;
+      border-bottom: 1px solid rgba(213,179,107,.2);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Noto Serif Armenian', serif;
+      color: var(--gold);
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 680px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 50px;
+      padding: 75px 0;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Noto Serif Armenian', serif;
+    }
+
+    h1 {
+      font-size: clamp(45px, 7vw, 82px);
+      line-height: 1.15;
+      color: var(--cream);
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 2;
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 14px 25px;
+      border-radius: 3px;
+      font-size: 13px;
+      font-weight: 800;
+      transition: .3s;
+      cursor: pointer;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--green);
+    }
+
+    .btn-gold:hover {
+      background: #f0d18b;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--green);
+    }
+
+    .hero-art {
+      min-height: 450px;
+      border: 1px solid rgba(213,179,107,.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      background:
+        radial-gradient(circle at center, rgba(109,38,56,.7), transparent 65%),
+        linear-gradient(145deg, #1c4035, #0b201b);
+      padding: 35px;
+    }
+
+    .hero-art::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(213,179,107,.35);
+    }
+
+    .art-circle {
+      width: 240px;
+      height: 240px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 25px;
+      position: relative;
+      z-index: 1;
+      background: rgba(16,43,36,.65);
+    }
+
+    .art-circle span {
+      font-family: 'Noto Serif Armenian', serif;
+      font-size: 32px;
+      color: var(--gold);
+      line-height: 1.5;
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 5vw, 45px);
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 620px;
+      margin: auto;
+      font-size: 14px;
+    }
+
+    .podcast-section {
+      background: var(--cream);
+      color: var(--green);
+    }
+
+    .podcast-section .section-heading p {
+      color: #66675f;
+    }
+
+    .podcast-card {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 40px;
+      align-items: center;
+      background: #e9e1d2;
+      padding: 35px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .podcast-cover {
+      min-height: 300px;
+      background:
+        radial-gradient(circle, rgba(213,179,107,.35), transparent 60%),
+        linear-gradient(145deg, var(--wine), #2c1820);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 25px;
+      border: 1px solid var(--gold);
+    }
+
+    .podcast-cover span {
+      font-family: 'Noto Serif Armenian', serif;
+      font-size: 35px;
+      line-height: 1.5;
+      color: var(--gold);
+    }
+
+    .podcast-info h3 {
+      font-size: 30px;
+      margin-bottom: 17px;
+    }
+
+    .podcast-info p {
+      color: #62645c;
+      line-height: 1.9;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .platforms {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .platform {
+      background: var(--green);
+      color: var(--cream);
+      text-align: center;
+      padding: 15px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      transition: .3s;
+    }
+
+    .platform:hover {
+      background: var(--wine);
+      transform: translateY(-3px);
+    }
+
+    .social-section {
+      background: var(--green2);
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .social-card {
+      padding: 25px 15px;
+      text-align: center;
+      border: 1px solid rgba(213,179,107,.35);
+      transition: .3s;
+    }
+
+    .social-card:hover {
+      background: var(--wine);
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+    .social-card strong {
+      display: block;
+      color: var(--gold);
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    .social-card span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .opportunities {
+      background: var(--cream);
+      color: var(--green);
+    }
+
+    .opportunity-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .opportunity {
+      background: var(--white);
+      padding: 32px 25px;
+      border-bottom: 3px solid var(--gold);
+      transition: .3s;
+    }
+
+    .opportunity:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    }
+
+    .opportunity .number {
+      color: var(--wine);
+      font-family: 'Noto Serif Armenian', serif;
+      font-size: 35px;
+      margin-bottom: 18px;
+    }
+
+    .opportunity h3 {
+      font-size: 21px;
+      margin-bottom: 15px;
+    }
+
+    .opportunity p {
+      color: #66675f;
+      font-size: 13px;
+      line-height: 1.9;
+      margin-bottom: 22px;
+    }
+
+    .text-link {
+      color: var(--wine);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .contact {
+      text-align: center;
+      background:
+        radial-gradient(circle at center, rgba(109,38,56,.3), transparent 65%),
+        var(--green);
+    }
+
+    .contact h2 {
+      font-size: clamp(32px, 5vw, 48px);
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      line-height: 1.9;
+      margin-bottom: 30px;
+    }
+
+    footer {
+      padding: 25px 0;
+      border-top: 1px solid rgba(213,179,107,.2);
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer span {
+      color: var(--gold);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 800px) {
+      .nav {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 0;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .hero-art {
+        min-height: 350px;
+      }
+
+      .podcast-card {
+        grid-template-columns: 1fr;
+      }
+
+      .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .opportunity-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      section {
+        padding: 65px 0;
+      }
+
+      .platforms {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .podcast-card {
+        padding: 18px;
+      }
+
+      .social-grid {
+        gap: 10px;
+      }
+
+      .social-card {
+        padding: 20px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">ՆՈՐ ՀԱՅԵԼԻ</a>
+
+      <nav class="nav-links">
+        <a href="#about">Մեր մասին</a>
+        <a href="#podcast">Փոդքասթ</a>
+        <a href="#social">Սոցիալական ցանցեր</a>
+        <a href="#contact">Կապ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="about">
+      <div class="reveal">
+        <div class="eyebrow">Բարի գալուստ</div>
+        <h1>Նոր <span>Հայելի</span></h1>
+        <p class="hero-text">
+          Տարածք՝ մտքերի, պատմությունների, անկեղծ զրույցների
+          և նոր բացահայտումների համար։ Նայիր աշխարհին նոր
+          տեսանկյունից և բացահայտիր ինքդ քեզ։
+        </p>
+
+        <div class="buttons">
+          <a href="#podcast" class="btn btn-gold">Լսել փոդքասթը</a>
+          <a href="#contact" class="btn btn-outline">Կապ հաստատել</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="art-circle">
+          <span>Նոր<br>Հայելի</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="podcast-section" id="podcast">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Լսիր և բացահայտիր</div>
+          <h2>Մեր փոդքասթը</h2>
+          <p>
+            Հետաքրքիր զրույցներ, նոր գաղափարներ և պատմություններ,
+            որոնք կարող են փոխել քո հայացքը։
+          </p>
+        </div>
+
+        <div class="podcast-card reveal">
+          <div class="podcast-cover">
+            <span>ՆՈՐ<br>ՀԱՅԵԼԻ</span>
+          </div>
+
+          <div class="podcast-info">
+            <h3>Նոր Հայելի Podcast</h3>
+            <p>
+              Միացիր մեր զրույցներին և լսիր թեմաներ, որոնք
+              ոգեշնչում են մտածել, զարգանալ և բացահայտել
+              նոր հնարավորություններ։
+            </p>
+
+            <a href="#platforms" class="btn btn-gold">Լսել հիմա</a>
+
+            <div class="platforms" id="platforms">
+              <a class="platform" href="#" target="_blank">YouTube</a>
+              <a class="platform" href="#" target="_blank">Spotify</a>
+              <a class="platform" href="#" target="_blank">Apple Podcasts</a>
+              <a class="platform" href="#" target="_blank">Castbox</a>
+              <a class="platform" href="#" target="_blank">Pocket Casts</a>
+              <a class="platform" href="#" target="_blank">Amazon Music</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-section" id="social">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Միացիր մեզ</div>
+          <h2>Հետևիր մեզ</h2>
+          <p>
+            Մնա կապի մեջ, հետևիր նորություններին և բաց մի թող
+            մեր նոր հրապարակումները։
+          </p>
+        </div>
+
+        <div class="social-grid reveal">
+          <a href="#" class="social-card" target="_blank">
+            <strong>Instagram</strong>
+            <span>Հետևիր մեզ</span>
+          </a>
+
+          <a href="#" class="social-card" target="_blank">
+            <strong>Facebook</strong>
+            <span>Միացիր համայնքին</span>
+          </a>
+
+          <a href="#" class="social-card" target="_blank">
+            <strong>YouTube</strong>
+            <span>Դիտիր տեսանյութերը</span>
+          </a>
+
+          <a href="#" class="social-card" target="_blank">
+            <strong>TikTok</strong>
+            <span>Բացահայտիր մեզ</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="opportunities" id="opportunities">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Հնարավորություններ</div>
+          <h2>Ստեղծենք միասին</h2>
+          <p>
+            «Նոր Հայելին» բաց է նոր գաղափարների,
+            համագործակցության և հետաքրքիր նախաձեռնությունների համար։
+          </p>
+        </div>
+
+        <div class="opportunity-grid">
+          <div class="opportunity reveal">
+            <div class="number">01</div>
+            <h3>Գրանցում</h3>
+            <p>
+              Ցանկանո՞ւմ ես մասնակցել մեր նախաձեռնություններին։
+              Միացիր մեզ և դարձիր համայնքի մի մասը։
+            </p>
+            <a href="#" class="text-link">Գրանցվել →</a>
+          </div>
+
+          <div class="opportunity reveal">
+            <div class="number">02</div>
+            <h3>Համագործակցություն</h3>
+            <p>
+              Ունե՞ս հետաքրքիր գաղափար կամ համագործակցության
+              առաջարկ։ Մենք սիրով կքննարկենք այն։
+            </p>
+            <a href="#contact" class="text-link">Կապ հաստատել →</a>
+          </div>
+
+          <div class="opportunity reveal">
+            <div class="number">03</div>
+            <h3>Մասնագետների հետ</h3>
+            <p>
+              Միացիր մեր զրույցներին, ներկայացրու քո փորձը
+              և կիսվիր գիտելիքներով։
+            </p>
+            <a href="#contact" class="text-link">Դիմել →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container reveal">
+        <div class="eyebrow">Մնանք կապի մեջ</div>
+        <h2>Քո պատմությունը նույնպես կարևոր է</h2>
+        <p>
+          Ունենք հարցե՞ր, առաջարկնե՞ր կամ համագործակցության գաղափա՞ր։
+          Գրիր մեզ։
+        </p>
+
+        <a href="mailto:info@example.com" class="btn btn-gold">
+          Գրել մեզ
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 <span>Նոր Հայելի</span> · Բոլոր իրավունքները պաշտպանված են։
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((element) => {
+      observer.observe(element);
+    });
+  </script>
+
+</body>
+</html>
+
