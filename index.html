@@ -24,8 +24,12 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{
-  margin:0;color:var(--ink);background:var(--cream);
-  font-family:'DM Sans',sans-serif;line-height:1.7;overflow-x:hidden;
+  margin:0;
+  color:var(--ink);
+  background:var(--cream);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.7;
+  overflow-x:hidden;
 }
 a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit}
@@ -33,49 +37,80 @@ button,input,select,textarea{font:inherit}
 
 /* HEADER */
 header{
-  min-height:90px;display:flex;align-items:center;
-  justify-content:space-between;position:relative;z-index:10;
+  min-height:90px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:relative;
+  z-index:10;
 }
 .logo{
-  width:65px;height:55px;border:1px solid var(--ink);
-  border-radius:50%;display:grid;place-items:center;
+  width:65px;
+  height:55px;
+  border:1px solid var(--ink);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
   font:italic 23px 'Playfair Display',serif;
-  letter-spacing:2px;white-space:nowrap;
+  letter-spacing:2px;
+  white-space:nowrap;
 }
 .nav{display:flex;align-items:center;gap:30px;font-size:12px}
 .nav a{position:relative;padding:8px 0}
 .nav a:after{
-  content:"";position:absolute;left:0;bottom:0;
-  width:0;height:1px;background:var(--ink);transition:width .35s;
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:0;
+  height:1px;
+  background:var(--ink);
+  transition:width .35s;
 }
 .nav a:hover:after{width:100%}
 .lang button{
-  background:transparent;border:0;cursor:pointer;
-  padding:7px;color:var(--muted);
+  background:transparent;
+  border:0;
+  cursor:pointer;
+  padding:7px;
+  color:var(--muted);
 }
-.lang button.active{color:var(--ink);border-bottom:1px solid}
+.lang button.active{
+  color:var(--ink);
+  border-bottom:1px solid;
+}
 
 /* HERO */
 .hero{
-  min-height:680px;position:relative;display:grid;
-  grid-template-columns:1fr 1fr;align-items:center;
-  gap:35px;padding:40px 0 65px;isolation:isolate;
+  min-height:680px;
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:35px;
+  padding:40px 0 65px;
+  isolation:isolate;
 }
 .hero:before{
-  content:"";position:absolute;
-  inset:-90px calc((88vw - 100vw)/2) 0;z-index:-2;
+  content:"";
+  position:absolute;
+  inset:-90px calc((88vw - 100vw)/2) 0;
+  z-index:-2;
   background:
     linear-gradient(90deg,rgba(220,234,245,.12),rgba(220,234,245,.05)),
     url('assets/portfolio-bg.png') center center/cover no-repeat;
 }
 .hero-copy{padding:35px 0;max-width:590px}
 .eyebrow{
-  font-size:12px;letter-spacing:4px;text-transform:uppercase;
+  font-size:12px;
+  letter-spacing:4px;
+  text-transform:uppercase;
   color:var(--sage-dark);
 }
 .hero h1{
   font:normal clamp(65px,9vw,112px)/.98 'Playfair Display',serif;
-  margin:20px 0;letter-spacing:-4px;
+  margin:20px 0;
+  letter-spacing:-4px;
 }
 .hero h1 span{display:block}
 .hero-subtitle{
@@ -85,34 +120,64 @@ header{
 .hero-copy p{color:#63778A;max-width:480px;font-size:15px}
 .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
 .btn{
-  display:inline-flex;align-items:center;gap:12px;
-  padding:13px 25px;border-radius:40px;background:var(--ink);
-  color:white;font-size:12px;transition:transform .3s,background .3s;
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  padding:13px 25px;
+  border-radius:40px;
+  background:var(--ink);
+  color:white;
+  font-size:12px;
+  transition:transform .3s,background .3s;
 }
 .btn:hover{transform:translateY(-4px);background:var(--sage-dark)}
-.btn.light{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.light{
+  background:transparent;
+  color:var(--ink);
+  border:1px solid var(--ink);
+}
 .portrait{
-  height:570px;max-width:490px;width:100%;justify-self:end;
-  overflow:hidden;border-radius:230px 230px 8px 8px;
-  position:relative;box-shadow:0 20px 60px rgba(18,43,73,.12);
+  height:570px;
+  max-width:490px;
+  width:100%;
+  justify-self:end;
+  overflow:hidden;
+  border-radius:230px 230px 8px 8px;
+  position:relative;
+  box-shadow:0 20px 60px rgba(18,43,73,.12);
 }
 .portrait img{
-  width:100%;height:100%;object-fit:cover;
-  object-position:center 30%;transition:transform 1.2s;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 30%;
+  transition:transform 1.2s;
 }
 .portrait:hover img{transform:scale(1.035)}
 .socials{display:flex;gap:17px;margin-top:45px}
 .socials a{
-  width:39px;height:39px;border:1px solid var(--ink);
-  border-radius:50%;display:grid;place-items:center;
-  font-size:14px;transition:.3s;
+  width:39px;
+  height:39px;
+  border:1px solid var(--ink);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:14px;
+  transition:.3s;
 }
-.socials a:hover{background:var(--ink);color:white;transform:translateY(-4px)}
+.socials a:hover{
+  background:var(--ink);
+  color:white;
+  transform:translateY(-4px);
+}
 
-/* INSTAGRAM SVG */
+/* INSTAGRAM ICON */
 .instagram-icon{
-  width:22px;height:22px;flex-shrink:0;
-  display:inline-block;color:currentColor;
+  width:22px;
+  height:22px;
+  flex-shrink:0;
+  display:inline-block;
+  color:currentColor;
 }
 
 /* GENERAL SECTIONS */
@@ -123,17 +188,21 @@ section{padding:110px 0;position:relative}
 }
 .section-title em{color:var(--sage-dark);font-weight:400}
 .section-label{
-  color:var(--sage-dark);font-size:11px;
-  letter-spacing:4px;text-transform:uppercase;margin-bottom:12px;
+  color:var(--sage-dark);
+  font-size:11px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  margin-bottom:12px;
 }
 
 /* SCROLL REVEAL */
 .reveal{
-  opacity:0;transform:translateY(55px);
-  transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);
+  opacity:0;
+  transform:translateY(45px);
+  transition:opacity .8s ease,transform .8s ease;
 }
-.reveal.left{transform:translateX(-55px)}
-.reveal.right{transform:translateX(55px)}
+.reveal.left{transform:translateX(-45px)}
+.reveal.right{transform:translateX(45px)}
 .reveal.visible{opacity:1;transform:translate(0,0)}
 .delay-1{transition-delay:.12s}
 .delay-2{transition-delay:.24s}
@@ -141,24 +210,42 @@ section{padding:110px 0;position:relative}
 
 /* ABOUT */
 #about{
-  background:var(--sage);margin:0 calc((88vw - 100vw)/2);
+  background:var(--sage);
+  margin:0 calc((88vw - 100vw)/2);
   padding-left:calc((100vw - 88vw)/2);
   padding-right:calc((100vw - 88vw)/2);
 }
 .about-grid{
-  display:grid;grid-template-columns:1.1fr .9fr;
-  gap:10%;align-items:start;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:10%;
+  align-items:start;
 }
 .about-text{
-  font:normal 21px/1.9 'Playfair Display',serif;color:#263F58;
+  font:normal 21px/1.9 'Playfair Display',serif;
+  color:#263F58;
 }
-.about-details{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.fact{padding:0 0 15px;border-bottom:1px solid rgba(18,43,73,.2)}
+.about-details{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+.fact{
+  padding:0 0 15px;
+  border-bottom:1px solid rgba(18,43,73,.2);
+}
 .fact small{
-  display:block;font-size:10px;text-transform:uppercase;
-  letter-spacing:2px;color:#456F94;
+  display:block;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  color:#456F94;
 }
-.fact strong{font-size:13px;font-weight:500;overflow-wrap:anywhere}
+.fact strong{
+  font-size:13px;
+  font-weight:500;
+  overflow-wrap:anywhere;
+}
 
 /* MOBILE */
 @media(max-width:760px){
@@ -166,11 +253,21 @@ section{padding:110px 0;position:relative}
   header{height:75px}
   .logo{width:58px;height:46px;font-size:20px}
   .nav{display:none}
-  .hero{grid-template-columns:1fr;gap:25px;padding:30px 0 60px}
-  .hero:before{inset:-75px -6vw 0;background-position:center}
+  .hero{
+    grid-template-columns:1fr;
+    gap:25px;
+    padding:30px 0 60px;
+  }
+  .hero:before{
+    inset:-75px -6vw 0;
+    background-position:center;
+  }
   .portrait{
-    grid-row:1;height:440px;width:min(100%,390px);
-    justify-self:center;border-radius:200px 200px 8px 8px;
+    grid-row:1;
+    height:440px;
+    width:min(100%,390px);
+    justify-self:center;
+    border-radius:200px 200px 8px 8px;
   }
   .hero-copy{grid-row:2}
   .hero h1{font-size:65px;letter-spacing:-2px}
@@ -215,16 +312,20 @@ section{padding:110px 0;position:relative}
 
 <main>
 
+<!-- HERO -->
 <div class="hero">
   <div class="hero-copy">
     <div class="eyebrow reveal" data-i="intro">Hello, I'm</div>
+
     <h1 class="reveal delay-1">
       <span>Lilit</span>
       <span>Margaryan</span>
     </h1>
+
     <div class="hero-subtitle reveal delay-2" data-i="heroSubtitle">
       A Dreamer. A Creator. A Learner.
     </div>
+
     <p class="reveal delay-3" data-i="heroText">
       Communicative and responsible professional with experience in sales,
       customer service, marketing and apartment rentals.
@@ -280,14 +381,17 @@ section{padding:110px 0;position:relative}
         <small data-i="fullName">Full name</small>
         <strong>Lilit Margaryan</strong>
       </div>
+
       <div class="fact">
         <small data-i="birth">Date of birth</small>
         <strong>10.12.1998</strong>
       </div>
+
       <div class="fact">
         <small data-i="phone">Phone</small>
         <strong>+374 95 155 528</strong>
       </div>
+
       <div class="fact">
         <small>Email</small>
         <strong>margaryan.lilith1@gmail.com</strong>
@@ -405,7 +509,6 @@ section{padding:110px 0;position:relative}
   <h2 class="section-title reveal" data-i="skillsTitle">My <em>Skills</em></h2>
 
   <div class="skills-layout">
-
     <div>
       <h3 class="subheading reveal" data-i="professionalSkills">Professional Skills</h3>
 
@@ -479,7 +582,6 @@ section{padding:110px 0;position:relative}
       <div class="language"><span data-i="english">English</span><span>B1</span></div>
       <div class="language"><span data-i="russian">Russian</span><span>B1</span></div>
     </div>
-
   </div>
 </section>
 
@@ -510,7 +612,7 @@ section{padding:110px 0;position:relative}
       </a>
     </div>
 
-    <form class="booking-form reveal right" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
+    <form class="booking-form" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
       <h3 class="subheading" data-i="bookTitle">Book a Call</h3>
 
       <div class="form-row">
@@ -534,7 +636,6 @@ section{padding:110px 0;position:relative}
       </div>
 
       <textarea name="message" rows="4" placeholder="Message / purpose" data-placeholder="messagePlaceholder"></textarea>
-
       <button class="btn" type="submit" data-i="sendMessage">Send Message →</button>
     </form>
   </div>
@@ -550,11 +651,12 @@ const translations = {
   en: {
     navHome:"Home",navAbout:"About Me",navExperience:"Experience",
     navEducation:"Education",navSkills:"Skills",navContact:"Contact",
-    intro:"Hello, I'm",heroSubtitle:"A Dreamer. A Creator. A Learner.",
+    intro:"Hello, I'm",
+    heroSubtitle:"A Dreamer. A Creator. A Learner.",
     heroText:"Communicative and responsible professional with experience in sales, customer service, marketing and apartment rentals.",
     aboutBtn:"About Me →",contactMe:"Contact me",
     aboutLabel:"A little about me",aboutTitle:"About <em>Me</em>",
-    aboutText:"I have more than three years of experience across sales, customer service, marketing and apartment rental organization. I value clear communication, trust and a thoughtful approach to every client.",
+    aboutText:"I have more than three years of experience across sales, customer service, marketing and apartment rental organization. I value clear communication, trust and a thoughtful approach to every client. I am motivated to continue developing professionally, especially in real estate and client relations.",
     fullName:"Full name",birth:"Date of birth",phone:"Phone",
     expLabel:"My journey",expTitle:"Work <em>Experience</em>",
     manager:"Manager",consultant:"Sales Consultant",
@@ -571,40 +673,51 @@ const translations = {
     eduLabel:"Learning & development",eduTitle:"Education & <em>Courses</em>",
     university:"Armenian State Pedagogical University",
     degree:"Primary Education",higher:"Higher Education",
-    additional:"Additional Learning & Courses",selfLearning:"Self-learning",
+    additional:"Additional Learning & Courses",
+    selfLearning:"Self-learning",
     plannedText:"Freelancing & Remote Work Skills",
     plannedLabel:"Planned — Not completed yet",
     skillsLabel:"What I can do",skillsTitle:"My <em>Skills</em>",
     professionalSkills:"Professional Skills",
     salesSkills:"Sales & Financial Skills",
-    bankLoans:"Bank Loan Programs",installments:"Installment Financing",
-    negotiation:"Sales & Negotiation",customerRelations:"Customer Relations",
-    qualities:"Personal Qualities",quality1:"Communicative",
-    quality2:"Responsible",quality3:"Proactive",
-    quality4:"Goal-oriented",quality5:"Quick learner",
+    bankLoans:"Bank Loan Programs",
+    installments:"Installment Financing",
+    negotiation:"Sales & Negotiation",
+    customerRelations:"Customer Relations",
+    qualities:"Personal Qualities",
+    quality1:"Communicative",quality2:"Responsible",
+    quality3:"Proactive",quality4:"Goal-oriented",
+    quality5:"Quick learner",
     languagesTitle:"Languages",armenian:"Armenian",native:"Native",
     english:"English",russian:"Russian",
     contactLabel:"Let's connect",contactTitle:"Get in <em>Touch</em>",
     contactText:"Feel free to contact me for opportunities, collaborations or just to say hello.",
-    bookTitle:"Book a Call",firstName:"First name",lastName:"Last name",
-    phonePlaceholder:"Phone",emailPlaceholder:"Email",
-    selectTime:"Preferred time",messagePlaceholder:"Message / purpose",
-    sendMessage:"Send Message →",rights:"All rights reserved.",
-    backTop:"Back to top ↑"
+    bookTitle:"Book a Call",firstName:"First name",
+    lastName:"Last name",phonePlaceholder:"Phone",
+    emailPlaceholder:"Email",selectTime:"Preferred time",
+    messagePlaceholder:"Message / purpose",
+    sendMessage:"Send Message →",
+    rights:"All rights reserved.",backTop:"Back to top ↑"
   },
 
   hy: {
-    navHome:"Գլխավոր",navAbout:"Իմ մասին",navExperience:"Աշխատանքային փորձ",
-    navEducation:"Կրթություն",navSkills:"Հմտություններ",navContact:"Կապ",
-    intro:"Ողջույն, ես",heroSubtitle:"Երազող։ Ստեղծող։ Սովորող։",
+    navHome:"Գլխավոր",navAbout:"Իմ մասին",
+    navExperience:"Աշխատանքային փորձ",
+    navEducation:"Կրթություն",navSkills:"Հմտություններ",
+    navContact:"Կապ",
+    intro:"Ողջույն, ես",
+    heroSubtitle:"Երազող։ Ստեղծող։ Սովորող։",
     heroText:"Շփվող և պատասխանատու մասնագետ՝ վաճառքի, հաճախորդների սպասարկման, մարքեթինգի և բնակարանների վարձակալության ոլորտներում փորձով։",
     aboutBtn:"Իմ մասին →",contactMe:"Կապ հաստատել",
     aboutLabel:"Մի փոքր իմ մասին",aboutTitle:"Իմ <em>մասին</em>",
-    aboutText:"Ունեմ ավելի քան երեք տարվա աշխատանքային փորձ վաճառքի, հաճախորդների սպասարկման, մարքեթինգի և բնակարանների վարձակալության կազմակերպման ոլորտներում։ Կարևորում եմ արդյունավետ հաղորդակցությունը, վստահությունը և յուրաքանչյուր հաճախորդի նկատմամբ անհատական մոտեցումը։ ",
-    fullName:"Անուն, ազգանուն",birth:"Ծննդյան ամսաթիվ",phone:"Հեռախոս",
-    expLabel:"Իմ աշխատանքային ուղին",expTitle:"Աշխատանքային <em>փորձ</em>",
+    aboutText:"Ունեմ ավելի քան երեք տարվա աշխատանքային փորձ վաճառքի, հաճախորդների սպասարկման, մարքեթինգի և բնակարանների վարձակալության կազմակերպման ոլորտներում։ Կարևորում եմ արդյունավետ հաղորդակցությունը, վստահությունը և յուրաքանչյուր հաճախորդի նկատմամբ անհատական մոտեցումը։ Նպատակ ունեմ շարունակել մասնագիտական զարգացումս, հատկապես անշարժ գույքի և հաճախորդների հետ աշխատանքի ոլորտում։",
+    fullName:"Անուն, ազգանուն",birth:"Ծննդյան ամսաթիվ",
+    phone:"Հեռախոս",
+    expLabel:"Իմ աշխատանքային ուղին",
+    expTitle:"Աշխատանքային <em>փորձ</em>",
     manager:"Մենեջեր",consultant:"Վաճառքի խորհրդատու",
-    rental:"Բնակարանների վարձակալության մասնագետ",marketing:"Մարքեթինգի բաժին",
+    rental:"Բնակարանների վարձակալության մասնագետ",
+    marketing:"Մարքեթինգի բաժին",
     school:"«Ուսում» մասնավոր հանրակրթական դպրոց",
     teacher:"Դասվար",assistant:"Ուսուցչի օգնական",
     job1:"Կազմակերպել եմ առօրյա աշխատանքները, սպասարկել հաճախորդներին, բացահայտել նրանց կարիքները, իրականացրել վաճառք և բանակցություններ, վերահսկել սպասարկման որակը։",
@@ -614,37 +727,47 @@ const translations = {
     job5:"Օգնել եմ հաճախորդներին, ներկայացրել ապրանքները, աջակցել վաճառքի գործընթացին և ապահովել դրական սպասարկում։",
     job6:"Ունեցել եմ իմ առաջին դասարանը, պլանավորել դասերը, աջակցել աշակերտների զարգացմանը և համագործակցել ծնողների ու գործընկերների հետ։",
     job7:"Աջակցել եմ դասվարին, օգնել աշակերտներին դասերի ընթացքում և նպաստել կազմակերպված ուսումնական միջավայրի պահպանմանը։",
-    eduLabel:"Կրթություն և զարգացում",eduTitle:"Կրթություն և <em>դասընթացներ</em>",
+    eduLabel:"Կրթություն և զարգացում",
+    eduTitle:"Կրթություն և <em>դասընթացներ</em>",
     university:"Հայաստանի պետական մանկավարժական համալսարան",
-    degree:"Տարրական մանկավարժություն",higher:"Բարձրագույն կրթություն",
+    degree:"Տարրական մանկավարժություն",
+    higher:"Բարձրագույն կրթություն",
     additional:"Լրացուցիչ ուսուցում և դասընթացներ",
     selfLearning:"Ինքնուսուցում",
     plannedText:"Ֆրիլանս և հեռավար աշխատանքի հմտություններ",
     plannedLabel:"Պլանավորված է — դեռ ավարտված չէ",
-    skillsLabel:"Ինչ կարող եմ անել",skillsTitle:"Իմ <em>հմտությունները</em>",
+    skillsLabel:"Ինչ կարող եմ անել",
+    skillsTitle:"Իմ <em>հմտությունները</em>",
     professionalSkills:"Մասնագիտական հմտություններ",
     salesSkills:"Վաճառք և ֆինանսական հմտություններ",
     bankLoans:"Բանկային վարկային ծրագրեր",
     installments:"Ապառիկ ֆինանսավորում",
     negotiation:"Վաճառք և բանակցություններ",
     customerRelations:"Հաճախորդների հետ հարաբերություններ",
-    qualities:"Անձնական որակներ",quality1:"Շփվող",
-    quality2:"Պատասխանատու",quality3:"Նախաձեռնող",
-    quality4:"Նպատակասլաց",quality5:"Արագ սովորող",
-    languagesTitle:"Լեզուներ",armenian:"Հայերեն",native:"Մայրենի",
+    qualities:"Անձնական որակներ",
+    quality1:"Շփվող",quality2:"Պատասխանատու",
+    quality3:"Նախաձեռնող",quality4:"Նպատակասլաց",
+    quality5:"Արագ սովորող",
+    languagesTitle:"Լեզուներ",
+    armenian:"Հայերեն",native:"Մայրենի",
     english:"Անգլերեն",russian:"Ռուսերեն",
-    contactLabel:"Եկեք կապ հաստատենք",contactTitle:"Կապ <em>հաստատել</em>",
+    contactLabel:"Եկեք կապ հաստատենք",
+    contactTitle:"Կապ <em>հաստատել</em>",
     contactText:"Կարող եք կապ հաստատել ինձ հետ աշխատանքի հնարավորությունների, համագործակցության կամ պարզապես ողջույնի համար։",
-    bookTitle:"Ամրագրել զանգ",firstName:"Անուն",lastName:"Ազգանուն",
-    phonePlaceholder:"Հեռախոս",emailPlaceholder:"Էլ․ հասցե",
-    selectTime:"Նախընտրելի ժամ",messagePlaceholder:"Նամակ / նպատակը",
-    sendMessage:"Ուղարկել →",rights:"Բոլոր իրավունքները պաշտպանված են։",
+    bookTitle:"Ամրագրել զանգ",
+    firstName:"Անուն",lastName:"Ազգանուն",
+    phonePlaceholder:"Հեռախոս",
+    emailPlaceholder:"Էլ․ հասցե",
+    selectTime:"Նախընտրելի ժամ",
+    messagePlaceholder:"Նամակ / նպատակը",
+    sendMessage:"Ուղարկել →",
+    rights:"Բոլոր իրավունքները պաշտպանված են։",
     backTop:"Վերադառնալ վերև ↑"
   }
 };
 
 function setLanguage(lang){
-  document.documentElement.lang = lang;
+  document.documentElement.lang=lang;
 
   document.querySelectorAll("[data-i]").forEach(el=>{
     const key=el.dataset.i;
@@ -664,6 +787,7 @@ function setLanguage(lang){
   document.getElementById("hyBtn").classList.toggle("active",lang==="hy");
 }
 
+/* REVEAL ANIMATION */
 const revealObserver=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
     if(entry.isIntersecting){
@@ -673,23 +797,68 @@ const revealObserver=new IntersectionObserver(entries=>{
   });
 },{threshold:.12});
 
-document.querySelectorAll(".reveal").forEach(el=>{
+document.querySelectorAll(".reveal:not(.job)").forEach(el=>{
   revealObserver.observe(el);
 });
 
-const jobObserver=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add("active");
-      jobObserver.unobserve(entry.target);
+/* TIMELINE SCROLL FILL */
+const timeline=document.querySelector(".timeline");
+const jobs=document.querySelectorAll(".job");
+
+function updateTimeline(){
+  if(!timeline)return;
+
+  const rect=timeline.getBoundingClientRect();
+  const viewportHeight=window.innerHeight;
+
+  /*
+    Գիծը սկսում է լցվել, երբ Timeline-ի սկիզբը
+    մոտենում է էկրանի ներքևի հատվածին։
+  */
+  const triggerPoint=viewportHeight*0.72;
+  const distance=triggerPoint-rect.top;
+
+  const progress=Math.max(
+    0,
+    Math.min(100,(distance/rect.height)*100)
+  );
+
+  timeline.style.setProperty(
+    "--timeline-progress",
+    progress+"%"
+  );
+
+  /*
+    Յուրաքանչյուր կետ լցվում է միայն այն ժամանակ,
+    երբ տվյալ աշխատանքի տողը հասնում է դիտման հատվածին։
+  */
+  jobs.forEach(job=>{
+    const jobTop=job.getBoundingClientRect().top;
+
+    if(jobTop<=triggerPoint){
+      job.classList.add("active");
+    }else{
+      job.classList.remove("active");
     }
   });
-},{threshold:.35});
+}
 
-document.querySelectorAll(".job").forEach(job=>{
-  jobObserver.observe(job);
-});
+let scrollFrame=false;
 
+function requestTimelineUpdate(){
+  if(!scrollFrame){
+    requestAnimationFrame(()=>{
+      updateTimeline();
+      scrollFrame=false;
+    });
+    scrollFrame=true;
+  }
+}
+
+window.addEventListener("scroll",requestTimelineUpdate,{passive:true});
+window.addEventListener("resize",requestTimelineUpdate);
+
+updateTimeline();
 setLanguage("en");
 </script>
 </body>
