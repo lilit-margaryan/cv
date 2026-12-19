@@ -4,500 +4,111 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lilit Margaryan | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
 <style>
-:root{
-  --cream:#f3ede4;
-  --paper:#faf7f1;
-  --sage:#c3cda9;
-  --sage-dark:#78836b;
-  --olive:#34392e;
-  --ink:#24231f;
-  --muted:#77736b;
-  --line:rgba(60,57,48,.17);
+:root {
+  --bg:#f4f0e9;
+  --paper:#fbf9f5;
+  --ink:#20201e;
+  --muted:#77736d;
+  --line:#ded8ce;
+  --accent:#78836b;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
+html{scroll-behavior:smooth}
 body{
-  margin:0;
-  color:var(--ink);
-  background:var(--cream);
-  font-family:'DM Sans',sans-serif;
-  line-height:1.7;
-  overflow-x:hidden;
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.65
 }
 a{color:inherit;text-decoration:none}
-button{font:inherit}
-.wrap{width:min(1240px,88%);margin:auto}
-/* HEADER */
+.wrap{width:min(1120px,90%);margin:auto}
 header{
-  height:90px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  position:relative;
-  z-index:10;
+  min-height:82px;display:flex;align-items:center;
+  justify-content:space-between;border-bottom:1px solid var(--line)
 }
-.logo{
-  width:55px;height:55px;
-  border:1px solid var(--ink);
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  font:italic 36px 'Playfair Display',serif;
-}
-.nav{
-  display:flex;
-  align-items:center;
-  gap:30px;
-  font-size:12px;
-}
-.nav a{
-  position:relative;
-  padding:8px 0;
-}
-.nav a:after{
-  content:"";
-  position:absolute;
-  left:0;bottom:0;
-  width:0;height:1px;
-  background:var(--ink);
-  transition:width .35s;
-}
-.nav a:hover:after{width:100%}
+.logo{font:bold 25px Georgia,serif;letter-spacing:1px}
+.nav{display:flex;gap:25px;font-size:12px;letter-spacing:1px;text-transform:uppercase}
 .lang button{
-  background:transparent;
-  border:0;
-  cursor:pointer;
-  padding:7px;
-  color:var(--muted);
+  border:0;background:none;padding:7px;cursor:pointer;
+  color:var(--muted);font-weight:bold
 }
-.lang button.active{
-  color:var(--ink);
-  border-bottom:1px solid;
-}
-/* HERO */
+.lang button.active{color:var(--ink);border-bottom:1px solid}
 .hero{
-  min-height:680px;
-  position:relative;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:35px;
-  padding:40px 0 65px;
-  isolation:isolate;
+  min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;
+  align-items:center;gap:6%;padding:65px 0
 }
-.hero:before{
-  content:"";
-  position:absolute;
-  inset:-90px calc((88vw - 100vw)/2) 0;
-  z-index:-2;
-  background:
-    linear-gradient(90deg,rgba(243,237,228,.12),rgba(243,237,228,.05)),
-    url('assets/portfolio-bg.png') center center/cover no-repeat;
-}
-.hero-copy{
-  padding:35px 0;
-  max-width:590px;
-}
-.eyebrow{
-  font-size:12px;
-  letter-spacing:4px;
-  text-transform:uppercase;
-  color:var(--sage-dark);
-}
-.hero h1{
-  font:normal clamp(65px,9vw,112px)/.98 'Playfair Display',serif;
-  margin:20px 0;
-  letter-spacing:-4px;
-}
-.hero h1 span{display:block}
-.hero-subtitle{
-  font:italic clamp(22px,3vw,34px) 'Playfair Display',serif;
-  margin:0 0 25px;
-}
-.hero-copy p{
-  color:#6f6a61;
-  max-width:480px;
-  font-size:15px;
-}
-.actions{
-  display:flex;
-  gap:14px;
-  flex-wrap:wrap;
-  margin-top:32px;
-}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--accent)}
+h1{font:normal clamp(48px,7vw,82px)/1.03 Georgia,serif;margin:20px 0}
+.hero p{max-width:510px;color:var(--muted)}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
 .btn{
-  display:inline-flex;
-  align-items:center;
-  gap:12px;
-  padding:13px 25px;
-  border-radius:40px;
-  background:var(--ink);
-  color:white;
-  font-size:12px;
-  transition:transform .3s,background .3s;
+  display:inline-block;padding:13px 23px;background:var(--ink);
+  color:white;font-size:11px;letter-spacing:1px;text-transform:uppercase
 }
-.btn:hover{
-  transform:translateY(-4px);
-  background:var(--sage-dark);
-}
-.btn.light{
-  background:transparent;
-  color:var(--ink);
-  border:1px solid var(--ink);
-}
-.portrait{
-  height:570px;
-  max-width:490px;
-  width:100%;
-  justify-self:end;
-  overflow:hidden;
-  border-radius:230px 230px 8px 8px;
-  position:relative;
-  box-shadow:0 20px 60px rgba(55,45,30,.12);
-}
-.portrait img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center 30%;
-  transition:transform 1.2s;
-}
-.portrait:hover img{transform:scale(1.035)}
-.socials{
-  display:flex;
-  gap:17px;
-  margin-top:45px;
-}
-.socials a{
-  width:39px;height:39px;
-  border:1px solid var(--ink);
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  font-size:14px;
-  transition:.3s;
-}
-.socials a:hover{
-  background:var(--ink);
-  color:white;
-  transform:translateY(-4px);
-}
-/* GENERAL SECTIONS */
-section{
-  padding:110px 0;
-  position:relative;
-}
-.section-title{
-  font:normal clamp(38px,5vw,58px) 'Playfair Display',serif;
-  margin:0 0 45px;
-}
-.section-title em{
-  color:var(--sage-dark);
-  font-weight:400;
-}
-.section-label{
-  color:var(--sage-dark);
-  font-size:11px;
-  letter-spacing:4px;
-  text-transform:uppercase;
-  margin-bottom:12px;
-}
-/* SCROLL REVEAL */
-.reveal{
-  opacity:0;
-  transform:translateY(55px);
-  transition:
-    opacity .9s ease,
-    transform .9s cubic-bezier(.2,.7,.2,1);
-}
-.reveal.left{transform:translateX(-55px)}
-.reveal.right{transform:translateX(55px)}
-.reveal.visible{
-  opacity:1;
-  transform:translate(0,0);
-}
-.delay-1{transition-delay:.12s}
-.delay-2{transition-delay:.24s}
-.delay-3{transition-delay:.36s}
-/* ABOUT */
-#about{
-  background:var(--sage);
-  margin:0 calc((88vw - 100vw)/2);
-  padding-left:calc((100vw - 88vw)/2);
-  padding-right:calc((100vw - 88vw)/2);
-}
-.about-grid{
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:10%;
-  align-items:start;
-}
-.about-text{
-  font:normal 21px/1.9 'Playfair Display',serif;
-  color:#42483a;
-}
-.about-details{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-}
-.fact{
-  padding:0 0 15px;
-  border-bottom:1px solid rgba(40,45,32,.2);
-}
-.fact small{
-  display:block;
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:2px;
-  color:#666e59;
-}
-.fact strong{
-  font-size:13px;
-  font-weight:500;
-  overflow-wrap:anywhere;
-}
-/* EXPERIENCE */
-#experience{
-  background:var(--cream);
-}
-.timeline{
-  position:relative;
-  margin-top:30px;
-}
-.timeline:before{
-  content:"";
-  position:absolute;
-  top:0;bottom:0;
-  left:215px;
-  width:1px;
-  background:var(--line);
-}
+.btn.light{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.portrait{height:480px;background:#e5dfd5;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}
+section{padding:76px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:baseline;gap:22px;margin-bottom:32px}
+.number{color:var(--accent);font-size:12px;letter-spacing:2px}
+.section-head h2{font:normal 38px Georgia,serif;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%}
+.about-grid p{color:var(--muted);margin-top:0}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fact{border-bottom:1px solid var(--line);padding-bottom:12px}
+.fact small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase}
+.fact strong{font-size:14px;font-weight:500;overflow-wrap:anywhere}
 .job{
-  display:grid;
-  grid-template-columns:180px 1fr;
-  gap:70px;
-  position:relative;
-  padding:27px 0 38px;
-  border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:210px 1fr;gap:35px;
+  padding:24px 0;border-top:1px solid var(--line)
 }
-.job:before{
-  content:"";
-  position:absolute;
-  left:209px;
-  top:35px;
-  width:13px;height:13px;
-  border-radius:50%;
-  background:var(--sage-dark);
-  border:3px solid var(--cream);
-  box-shadow:0 0 0 1px var(--sage-dark);
-}
-.date{
-  color:var(--muted);
-  font-size:12px;
-  padding-top:5px;
-}
-.job h3{
-  font:normal 25px 'Playfair Display',serif;
-  margin:0 0 5px;
-}
-.company{
-  font-size:11px;
-  text-transform:uppercase;
-  letter-spacing:2px;
-  color:var(--sage-dark);
-}
-.job p,.job li{
-  color:var(--muted);
-  font-size:13px;
-}
-.job ul{
-  padding-left:18px;
-  margin-bottom:0;
-}
-/* EDUCATION */
-#education{
-  background:#e1e5d5;
-  margin:0 calc((88vw - 100vw)/2);
-  padding-left:calc((100vw - 88vw)/2);
-  padding-right:calc((100vw - 88vw)/2);
-}
-.education-card{
-  padding:35px;
-  background:rgba(255,255,255,.32);
-  border:1px solid rgba(70,75,55,.15);
-  max-width:750px;
-  transition:transform .4s,background .4s;
-}
-.education-card:hover{
-  transform:translateY(-7px);
-  background:rgba(255,255,255,.55);
-}
-.education-card h3{
-  font:normal 28px 'Playfair Display',serif;
-  margin:0 0 10px;
-}
-/* SKILLS */
-#skills{
-  background:var(--paper);
-}
-.two-col{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10%;
-}
-.subheading{
-  font:normal 26px 'Playfair Display',serif;
-  margin:0 0 24px;
-}
-.taglist{
-  display:flex;
-  flex-wrap:wrap;
-  gap:11px;
-}
-.tag{
-  border:1px solid #d8d5c9;
-  padding:10px 16px;
-  border-radius:30px;
-  font-size:12px;
-  color:#55594c;
-  transition:.3s;
-}
-.tag:hover{
-  background:var(--sage);
-  border-color:var(--sage);
-  transform:translateY(-3px);
-}
-.quality-heading{margin-top:40px}
+.date{font-size:12px;color:var(--muted)}
+.job h3{font:normal 23px Georgia,serif;margin:0 0 3px}
+.company{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}
+.job p,.job li{color:var(--muted);font-size:14px}
+.job ul{padding-left:18px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:8%}
+.taglist{display:flex;flex-wrap:wrap;gap:9px}
+.tag{border:1px solid var(--line);padding:9px 13px;font-size:12px;color:#5e5a54}
 .language{
-  display:flex;
-  justify-content:space-between;
-  padding:16px 0;
-  border-bottom:1px solid var(--line);
-  font-size:14px;
+  display:flex;justify-content:space-between;padding:13px 0;
+  border-bottom:1px solid var(--line);font-size:14px
 }
-.language span:last-child{
-  color:var(--sage-dark);
-  font-weight:600;
+.contact{
+  background:var(--ink);color:var(--paper);padding:65px 7%;
+  display:flex;justify-content:space-between;gap:30px;align-items:center
 }
-/* CONTACT */
-#contact{
-  padding:85px 0;
-  background:var(--olive);
-  color:var(--paper);
-  margin:0 calc((88vw - 100vw)/2);
-  padding-left:calc((100vw - 88vw)/2);
-  padding-right:calc((100vw - 88vw)/2);
-}
-.contact-inner{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:30px;
-}
-.contact-inner h2{
-  font:normal clamp(38px,5vw,58px) 'Playfair Display',serif;
-  margin:10px 0;
-}
-.contact-inner p{color:#d1d2c5}
-.contact-links a{
-  display:block;
-  margin:15px 0;
-  border-bottom:1px solid #777c6c;
-  padding-bottom:5px;
-  font-size:14px;
-  transition:color .3s;
-}
-.contact-links a:hover{color:var(--sage)}
-/* FOOTER */
+.contact h2{font:normal 38px Georgia,serif;margin:0}
+.contact p{color:#c4beb4}
+.contact a{color:white;border-bottom:1px solid #aaa}
 footer{
-  padding:25px 0;
-  color:var(--muted);
-  font-size:11px;
-  display:flex;
-  justify-content:space-between;
+  padding:24px 0;color:var(--muted);font-size:11px;
+  display:flex;justify-content:space-between
 }
-/* MOBILE */
 @media(max-width:760px){
-  .wrap{width:90%}
-  header{
-    height:75px;
-  }
-  .logo{
-    width:45px;height:45px;
-    font-size:29px;
-  }
+  header{padding:20px 0}
   .nav{display:none}
-  .hero{
-    grid-template-columns:1fr;
-    gap:25px;
-    padding:30px 0 60px;
-  }
-  .hero:before{
-    inset:-75px -6vw 0;
-    background-position:center;
-  }
-  .portrait{
-    grid-row:1;
-    height:440px;
-    width:min(100%,390px);
-    justify-self:center;
-    border-radius:200px 200px 8px 8px;
-  }
+  .hero{grid-template-columns:1fr;padding:48px 0;gap:30px}
+  .portrait{height:390px;grid-row:1}
   .hero-copy{grid-row:2}
-  .hero h1{
-    font-size:65px;
-    letter-spacing:-2px;
-  }
-  .hero-subtitle{font-size:23px}
-  section{padding:75px 0}
-  .about-grid,.two-col{
-    grid-template-columns:1fr;
-    gap:35px;
-  }
-  .about-text{font-size:19px}
-  .about-details{gap:18px}
-  .timeline:before{left:5px}
-  .job{
-    grid-template-columns:1fr;
-    gap:8px;
-    padding-left:28px;
-  }
-  .job:before{left:-1px}
-  .contact-inner{
-    display:block;
-  }
-  .contact-links{margin-top:35px}
-  footer{
-    gap:15px;
-    flex-wrap:wrap;
-  }
-}
-@media(prefers-reduced-motion:reduce){
-  *,*:before,*:after{
-    scroll-behavior:auto!important;
-    transition:none!important;
-  }
-  .reveal{
-    opacity:1;
-    transform:none;
-  }
+  .about-grid,.two-col{grid-template-columns:1fr;gap:30px}
+  .job{grid-template-columns:1fr;gap:7px}
+  .contact{display:block}
+  section{padding:55px 0}
+  .section-head h2{font-size:32px}
 }
 </style>
 </head>
+
 <body>
 <div class="wrap">
+
 <header>
-  <a class="logo" href="#">L</a>
+  <a class="logo" href="#">LM.</a>
   <nav class="nav">
-    <a href="#" data-i="navHome">Home</a>
-    <a href="#about" data-i="navAbout">About Me</a>
+    <a href="#about" data-i="navAbout">About</a>
     <a href="#experience" data-i="navExperience">Experience</a>
     <a href="#education" data-i="navEducation">Education</a>
-    <a href="#skills" data-i="navSkills">Skills</a>
     <a href="#contact" data-i="navContact">Contact</a>
   </nav>
   <div class="lang">
@@ -505,180 +116,146 @@ footer{
     <button id="hyBtn" onclick="setLanguage('hy')">հայ</button>
   </div>
 </header>
+
 <main>
-<!-- HERO -->
 <div class="hero">
   <div class="hero-copy">
-    <div class="eyebrow reveal" data-i="intro">Hello, I'm</div>
-    <h1 class="reveal delay-1">
-      <span>Lilit</span>
-      <span>Margaryan</span>
-    </h1>
-    <div class="hero-subtitle reveal delay-2" data-i="heroSubtitle">
-      A determined. A Creator. A Learner.
-    </div>
-    <p class="reveal delay-3" data-i="heroText">
+    <div class="eyebrow" data-i="intro">Personal portfolio</div>
+    <h1>Lilit<br>Margaryan</h1>
+    <p data-i="heroText">
       Communicative and responsible professional with experience in sales,
       customer service, marketing and apartment rentals.
     </p>
-    <div class="actions reveal delay-3">
-      <a class="btn" href="#about" data-i="aboutBtn">About Me →</a>
+    <div class="actions">
+      <a class="btn" href="#experience" data-i="viewWork">View my experience</a>
       <a class="btn light" href="#contact" data-i="contactMe">Contact me</a>
     </div>
-    <div class="socials reveal delay-3">
-      <a href="mailto:margaryan.lilith1@gmail.com" aria-label="Email">✉</a>
-      <a href="#experience" aria-label="Experience">↗</a>
-    </div>
   </div>
-  <div class="portrait reveal right">
-    <img src="assets/profile.jpg" alt="Lilit Margaryan">
+  <div class="portrait">
+    <img src="assets/Profile.jpeg" alt="Lilit Margaryan">
   </div>
 </div>
-<!-- ABOUT -->
+
 <section id="about">
-  <div class="reveal">
-    <div class="section-label" data-i="aboutLabel">A little about me</div>
-    <h2 class="section-title" data-i="aboutTitle">About <em>Me</em></h2>
-  </div>
+  <div class="section-head"><span class="number">01</span><h2 data-i="aboutTitle">About me</h2></div>
   <div class="about-grid">
-    <p class="about-text reveal left" data-i="aboutText">
-      I have more than three years of experience across sales,
-      customer service, marketing and apartment rental organization.
-      I value clear communication, trust and a thoughtful approach
-      to every client. I am motivated to continue developing
-      professionally, especially in real estate and client relations.
+    <p data-i="aboutText">
+      I have more than three years of experience across sales, customer service,
+      marketing and apartment rental organization. I value clear communication,
+      trust and a thoughtful approach to every client. I am motivated to continue
+      developing professionally, especially in real estate and client relations.
     </p>
-    <div class="about-details reveal right">
-      <div class="fact">
-        <small data-i="fullName">Full name</small>
-        <strong>Lilit Margaryan</strong>
-      </div>
-      <div class="fact">
-        <small data-i="birth">Date of birth</small>
-        <strong>10.12.1998</strong>
-      </div>
-      <div class="fact">
-        <small data-i="phone">Phone</small>
-        <strong>+374 95 155 528</strong>
-      </div>
-      <div class="fact">
-        <small>Email</small>
-        <strong>margaryan.lilith1@gmail.com</strong>
-      </div>
+    <div class="facts">
+      <div class="fact"><small data-i="fullName">Full name</small><strong>Lilit Margaryan</strong></div>
+      <div class="fact"><small data-i="birth">Date of birth</small><strong>10.12.1998</strong></div>
+      <div class="fact"><small data-i="phone">Phone</small><strong>+374 95 155 528</strong></div>
+      <div class="fact"><small>Email</small><strong>margaryan.lilith1@gmail.com</strong></div>
     </div>
   </div>
 </section>
-<!-- EXPERIENCE -->
+
 <section id="experience">
-  <div class="reveal">
-    <div class="section-label" data-i="experienceLabel">Where I've worked</div>
-    <h2 class="section-title" data-i="experienceTitle">My <em>Journey</em></h2>
-  </div>
-  <div class="timeline">
-    <article class="job reveal">
-      <div class="date">Nov 2025 — Nov 2026</div>
-      <div>
-        <h3 data-i="manager">Manager</h3>
-        <div class="company">Mobile Center</div>
-        <ul>
-          <li data-i="mm1">Organized daily operations and supported the team.</li>
-          <li data-i="mm2">Worked with customers to understand needs and recommend suitable solutions.</li>
-          <li data-i="mm3">Supported sales, negotiations and service quality.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="job reveal">
-      <div class="date">Oct 2024 — Nov 2025</div>
-      <div>
-        <h3 data-i="sales">Sales Consultant</h3>
-        <div class="company">Mobile Center</div>
-        <ul>
-          <li data-i="ms1">Presented products and services and advised customers.</li>
-          <li data-i="ms2">Helped customers choose solutions according to their needs and budget.</li>
-          <li data-i="ms3">Managed the sales process and answered customer questions.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="job reveal">
-      <div class="date">Aug 2024 — Oct 2024</div>
-      <div>
-        <h3 data-i="rental">Apartment Rental Specialist</h3>
-        <div class="company">Alvina Complex · Tsaghkadzor</div>
-        <ul>
-          <li data-i="a1">Presented apartments and rental conditions to prospective tenants.</li>
-          <li data-i="a2">Organized viewings, identified client needs and discussed rental terms.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="job reveal">
-      <div class="date">May 2024 — Aug 2024</div>
-      <div>
-        <h3 data-i="marketing">Marketing Department</h3>
-        <div class="company">Smart Academy</div>
-        <ul>
-          <li data-i="s1">Made cold calls and presented the academy's services.</li>
-          <li data-i="s2">Suggested social media content ideas and participated in photo and video shoots.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="job reveal">
-      <div class="date">Mar 2023 — May 2024</div>
-      <div>
-        <h3 data-i="sales">Sales Consultant</h3>
-        <div class="company">Plexiart</div>
-        <ul>
-          <li data-i="p1">Assisted visitors, presented products and supported purchase decisions.</li>
-          <li data-i="p2">Responded to customer needs and maintained service quality.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="job reveal">
-      <div class="date">Sep 2021 — Jan 2023</div>
-      <div>
-        <h3 data-i="teacher">Primary School Teacher</h3>
-        <div class="company" data-i="usum">Usum Private General Education School</div>
-        <ul>
-          <li data-i="u1">Led a first-grade class and planned lessons according to the curriculum.</li>
-          <li data-i="u2">Supported students individually and cooperated with parents and colleagues.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="job reveal">
-      <div class="date">Sep 2020 — Sep 2021</div>
-      <div>
-        <h3 data-i="assistant">Teacher Assistant</h3>
-        <div class="company" data-i="usum">Usum Private General Education School</div>
-        <ul>
-          <li data-i="ua1">Supported classroom activities and helped pupils with learning tasks.</li>
-          <li data-i="ua2">Worked closely with teachers, pupils and parents.</li>
-        </ul>
-      </div>
-    </article>
-  </div>
+  <div class="section-head"><span class="number">02</span><h2 data-i="experienceTitle">Experience</h2></div>
+
+  <article class="job">
+    <div class="date">Nov 2025 — Nov 2026</div>
+    <div>
+      <h3 data-i="manager">Manager</h3><div class="company">Mobile Center</div>
+      <ul>
+        <li data-i="mm1">Organized daily operations and supported the team.</li>
+        <li data-i="mm2">Worked with customers to understand needs and recommend suitable solutions.</li>
+        <li data-i="mm3">Supported sales, negotiations and service quality.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="date">Oct 2024 — Nov 2025</div>
+    <div>
+      <h3 data-i="sales">Sales Consultant</h3><div class="company">Mobile Center</div>
+      <ul>
+        <li data-i="ms1">Presented products and services and advised customers.</li>
+        <li data-i="ms2">Helped customers choose solutions according to their needs and budget.</li>
+        <li data-i="ms3">Managed the sales process and answered customer questions.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="date">Aug 2024 — Oct 2024</div>
+    <div>
+      <h3 data-i="rental">Apartment Rental Specialist</h3>
+      <div class="company">Alvina Complex · Tsaghkadzor</div>
+      <ul>
+        <li data-i="a1">Presented apartments and rental conditions to prospective tenants.</li>
+        <li data-i="a2">Organized viewings, identified client needs and discussed rental terms.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="date">May 2024 — Aug 2024</div>
+    <div>
+      <h3 data-i="marketing">Marketing Department</h3><div class="company">Smart Academy</div>
+      <ul>
+        <li data-i="s1">Made cold calls and presented the academy’s services.</li>
+        <li data-i="s2">Suggested social media content ideas and participated in photo and video shoots.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="date">Mar 2023 — May 2024</div>
+    <div>
+      <h3 data-i="sales">Sales Consultant</h3><div class="company">Plexiart</div>
+      <ul>
+        <li data-i="p1">Assisted visitors, presented products and supported purchase decisions.</li>
+        <li data-i="p2">Responded to customer needs and maintained service quality.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="date">Sep 2021 — Jan 2023</div>
+    <div>
+      <h3 data-i="teacher">Primary School Teacher</h3>
+      <div class="company" data-i="usum">Usum Private General Education School</div>
+      <ul>
+        <li data-i="u1">Led a first-grade class and planned lessons according to the curriculum.</li>
+        <li data-i="u2">Supported students individually and cooperated with parents and colleagues.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="date">Sep 2020 — Sep 2021</div>
+    <div>
+      <h3 data-i="assistant">Teacher Assistant</h3>
+      <div class="company" data-i="usum">Usum Private General Education School</div>
+      <ul>
+        <li data-i="ua1">Supported classroom activities and helped pupils with learning tasks.</li>
+        <li data-i="ua2">Worked closely with teachers, pupils and parents.</li>
+      </ul>
+    </div>
+  </article>
 </section>
-<!-- EDUCATION -->
+
 <section id="education">
-  <div class="reveal">
-    <div class="section-label" data-i="educationLabel">My background</div>
-    <h2 class="section-title" data-i="educationTitle">Education</h2>
-  </div>
-  <div class="education-card reveal">
+  <div class="section-head"><span class="number">03</span><h2 data-i="educationTitle">Education</h2></div>
+  <div class="job">
     <div class="date">2016 — 2020</div>
-    <h3 data-i="degree">Primary Education</h3>
-    <div class="company" data-i="university">
-      Armenian State Pedagogical University
+    <div>
+      <h3 data-i="degree">Primary Education</h3>
+      <div class="company" data-i="university">Armenian State Pedagogical University</div>
     </div>
   </div>
 </section>
-<!-- SKILLS -->
-<section id="skills">
-  <div class="reveal">
-    <div class="section-label" data-i="skillsLabel">What I bring</div>
-    <h2 class="section-title" data-i="skillsTitle">Skills & <em>Languages</em></h2>
-  </div>
+
+<section>
+  <div class="section-head"><span class="number">04</span><h2 data-i="skillsTitle">Skills & languages</h2></div>
   <div class="two-col">
-    <div class="reveal left">
-      <h3 class="subheading" data-i="skills">Professional skills</h3>
+    <div>
+      <h3 style="font:normal 23px Georgia" data-i="skills">Professional skills</h3>
       <div class="taglist">
         <span class="tag" data-i="sk1">Sales & negotiation</span>
         <span class="tag" data-i="sk2">Customer needs analysis</span>
@@ -689,9 +266,8 @@ footer{
         <span class="tag" data-i="sk7">Rental coordination</span>
         <span class="tag" data-i="sk8">Teamwork</span>
       </div>
-      <h3 class="subheading quality-heading" data-i="qualities">
-        Personal qualities
-      </h3>
+
+      <h3 style="font:normal 23px Georgia;margin-top:32px" data-i="qualities">Personal qualities</h3>
       <div class="taglist">
         <span class="tag" data-i="q1">Communicative</span>
         <span class="tag" data-i="q2">Responsible</span>
@@ -700,63 +276,48 @@ footer{
         <span class="tag" data-i="q5">Quick learner</span>
       </div>
     </div>
-    <div class="reveal right">
-      <h3 class="subheading" data-i="languages">Languages</h3>
-      <div class="language">
-        <span data-i="armenian">Armenian</span>
-        <span data-i="native">Native</span>
-      </div>
-      <div class="language">
-        <span data-i="english">English</span>
-        <span>B1</span>
-      </div>
-      <div class="language">
-        <span data-i="russian">Russian</span>
-        <span>B1</span>
-      </div>
+
+    <div>
+      <h3 style="font:normal 23px Georgia" data-i="languages">Languages</h3>
+      <div class="language"><span data-i="armenian">Armenian</span><span data-i="native">Native</span></div>
+      <div class="language"><span data-i="english">English</span><span>B1</span></div>
+      <div class="language"><span data-i="russian">Russian</span><span>B1</span></div>
     </div>
   </div>
 </section>
-<!-- CONTACT -->
-<section id="contact">
-  <div class="contact-inner">
-    <div class="reveal left">
-      <div class="eyebrow" style="color:#c3cda9" data-i="getInTouch">
-        Get in touch
-      </div>
+
+<section id="contact" style="border:0;padding-bottom:0">
+  <div class="contact">
+    <div>
+      <div class="eyebrow" style="color:#c6cfb8" data-i="getInTouch">Get in touch</div>
       <h2 data-i="contactTitle">Let's connect.</h2>
-      <p data-i="contactText">
-        I would be happy to discuss new opportunities.
-      </p>
+      <p data-i="contactText">I would be happy to discuss new opportunities.</p>
     </div>
-    <div class="contact-links reveal right">
-      <a href="tel:+37495155528">+374 95 155 528</a>
-      <a href="mailto:margaryan.lilith1@gmail.com">
-        margaryan.lilith1@gmail.com
-      </a>
+    <div>
+      <p><a href="tel:+37495155528">+374 95 155 528</a></p>
+      <p><a href="mailto:margaryan.lilith1@gmail.com">margaryan.lilith1@gmail.com</a></p>
     </div>
   </div>
 </section>
 </main>
+
 <footer>
   <span>© 2026 Lilit Margaryan</span>
   <span data-i="footer">Personal portfolio</span>
 </footer>
 </div>
+
 <script>
 const translations = {
 en:{
-navHome:"Home",navAbout:"About Me",navExperience:"Experience",
-navEducation:"Education",navSkills:"Skills",navContact:"Contact",
-intro:"Hello, I'm",
-heroSubtitle:"A Dreamer. A Creator. A Learner.",
+navAbout:"About",navExperience:"Experience",navEducation:"Education",navContact:"Contact",
+intro:"Personal portfolio",
 heroText:"Communicative and responsible professional with experience in sales, customer service, marketing and apartment rentals. I enjoy working with people, understanding their needs and finding the right solutions.",
-aboutBtn:"About Me →",contactMe:"Contact me",
-aboutLabel:"A little about me",aboutTitle:"About Me",
+viewWork:"View my experience",contactMe:"Contact me",
+aboutTitle:"About me",
 aboutText:"I have more than three years of experience across sales, customer service, marketing and apartment rental organization. I value clear communication, trust and a thoughtful approach to every client. I am motivated to continue developing professionally, especially in real estate and client relations.",
 fullName:"Full name",birth:"Date of birth",phone:"Phone",
-experienceLabel:"Where I've worked",experienceTitle:"My Journey",
-manager:"Manager",sales:"Sales Consultant",
+experienceTitle:"Experience",manager:"Manager",sales:"Sales Consultant",
 mm1:"Organized daily operations and supported the team.",
 mm2:"Worked with customers to understand needs and recommend suitable solutions.",
 mm3:"Supported sales, negotiations and service quality.",
@@ -767,50 +328,37 @@ rental:"Apartment Rental Specialist",
 a1:"Presented apartments and rental conditions to prospective tenants.",
 a2:"Organized viewings, identified client needs and discussed rental terms.",
 marketing:"Marketing Department",
-s1:"Made cold calls and presented the academy's services.",
+s1:"Made cold calls and presented the academy’s services.",
 s2:"Suggested social media content ideas and participated in photo and video shoots.",
 p1:"Assisted visitors, presented products and supported purchase decisions.",
 p2:"Responded to customer needs and maintained service quality.",
-teacher:"Primary School Teacher",
-usum:"Usum Private General Education School",
+teacher:"Primary School Teacher",usum:"Usum Private General Education School",
 u1:"Led a first-grade class and planned lessons according to the curriculum.",
 u2:"Supported students individually and cooperated with parents and colleagues.",
 assistant:"Teacher Assistant",
 ua1:"Supported classroom activities and helped pupils with learning tasks.",
 ua2:"Worked closely with teachers, pupils and parents.",
-educationLabel:"My background",
 educationTitle:"Education",degree:"Primary Education",
 university:"Armenian State Pedagogical University",
-skillsLabel:"What I bring",
-skillsTitle:"Skills & Languages",skills:"Professional skills",
-sk1:"Sales & negotiation",sk2:"Customer needs analysis",
-sk3:"Client relationships",sk4:"Cold calling",
-sk5:"Product presentation",sk6:"Objection handling",
-sk7:"Rental coordination",sk8:"Teamwork",
-qualities:"Personal qualities",
-q1:"Communicative",q2:"Responsible",q3:"Proactive",
-q4:"Goal-oriented",q5:"Quick learner",
+skillsTitle:"Skills & languages",skills:"Professional skills",
+sk1:"Sales & negotiation",sk2:"Customer needs analysis",sk3:"Client relationships",
+sk4:"Cold calling",sk5:"Product presentation",sk6:"Objection handling",
+sk7:"Rental coordination",sk8:"Teamwork",qualities:"Personal qualities",
+q1:"Communicative",q2:"Responsible",q3:"Proactive",q4:"Goal-oriented",q5:"Quick learner",
 languages:"Languages",armenian:"Armenian",native:"Native",
-english:"English",russian:"Russian",
-getInTouch:"Get in touch",
-contactTitle:"Let's connect.",
-contactText:"I would be happy to discuss new opportunities.",
+english:"English",russian:"Russian",getInTouch:"Get in touch",
+contactTitle:"Let's connect.",contactText:"I would be happy to discuss new opportunities.",
 footer:"Personal portfolio"
 },
 hy:{
-navHome:"Գլխավոր",navAbout:"Իմ մասին",
-navExperience:"Աշխատանքային փորձ",navEducation:"Կրթություն",
-navSkills:"Հմտություններ",navContact:"Կապ",
-intro:"Բարև, ես",
-heroSubtitle:"նպատակասլաց։ Ստեղծող։ Սովորող։",
+navAbout:"Իմ մասին",navExperience:"Աշխատանքային փորձ",navEducation:"Կրթություն",navContact:"Կապ",
+intro:"Անձնական պորտֆոլիո",
 heroText:"Շփվող և պատասխանատու մասնագետ՝ վաճառքի, հաճախորդների սպասարկման, մարքեթինգի և բնակարանների վարձակալության ոլորտներում փորձով։ Սիրում եմ աշխատել մարդկանց հետ, հասկանալ նրանց կարիքները և առաջարկել համապատասխան լուծումներ։",
-aboutBtn:"Իմ մասին →",contactMe:"Կապ հաստատել",
-aboutLabel:"Մի փոքր իմ մասին",aboutTitle:"Իմ մասին",
+viewWork:"Աշխատանքային փորձ",contactMe:"Կապ հաստատել",
+aboutTitle:"Իմ մասին",
 aboutText:"Ունեմ ավելի քան երեք տարվա աշխատանքային փորձ վաճառքի, հաճախորդների սպասարկման, մարքեթինգի և բնակարանների վարձակալության կազմակերպման ոլորտներում։ Կարևորում եմ հստակ հաղորդակցությունը, վստահությունը և յուրաքանչյուր հաճախորդի նկատմամբ անհատական մոտեցումը։ Ցանկանում եմ շարունակել մասնագիտական զարգացումը՝ հատկապես անշարժ գույքի և հաճախորդների հետ հարաբերությունների ոլորտում։",
 fullName:"Անուն Ազգանուն",birth:"Ծննդյան ամսաթիվ",phone:"Հեռախոս",
-experienceLabel:"Իմ աշխատանքային ուղին",
-experienceTitle:"Իմ աշխատանքային փորձը",
-manager:"Մենեջեր",sales:"Վաճառքի խորհրդատու",
+experienceTitle:"Աշխատանքային փորձ",manager:"Մենեջեր",sales:"Վաճառքի խորհրդատու",
 mm1:"Կազմակերպել եմ ամենօրյա աշխատանքային գործընթացը և աջակցել թիմին։",
 mm2:"Աշխատել եմ հաճախորդների հետ՝ հասկանալով նրանց կարիքներն ու առաջարկելով համապատասխան լուծումներ։",
 mm3:"Մասնակցել եմ վաճառքի, բանակցությունների և սպասարկման որակի վերահսկման գործընթացներին։",
@@ -825,74 +373,38 @@ s1:"Կատարել եմ սառը զանգեր և ներկայացրել ակադ
 s2:"Առաջարկել եմ սոցիալական մեդիայի բովանդակության գաղափարներ և մասնակցել ֆոտո/վիդեո նկարահանումներին։",
 p1:"Օգնել եմ այցելուներին, ներկայացրել ապրանքներն ու աջակցել գնման որոշման կայացմանը։",
 p2:"Արձագանքել եմ հաճախորդների կարիքներին և պահպանել սպասարկման որակը։",
-teacher:"Դասվար",
-usum:"«Ուսում» մասնավոր հանրակրթական դպրոց",
+teacher:"Դասվար",usum:"«Ուսում» մասնավոր հանրակրթական դպրոց",
 u1:"Ունեցել եմ առաջին դասարան և կազմակերպել ուսումնական գործընթացը՝ ըստ ծրագրի։",
 u2:"Աջակցել եմ աշակերտներին անհատական մոտեցմամբ և համագործակցել ծնողների ու գործընկերների հետ։",
 assistant:"Ուսուցչի օգնական",
 ua1:"Աջակցել եմ դասապրոցեսին և աշակերտներին ուսումնական առաջադրանքների կատարման ընթացքում։",
 ua2:"Համագործակցել եմ ուսուցիչների, աշակերտների և ծնողների հետ։",
-educationLabel:"Իմ կրթությունը",
-educationTitle:"Կրթություն",
-degree:"Տարրական մանկավարժություն",
+educationTitle:"Կրթություն",degree:"Տարրական մանկավարժություն",
 university:"Հայաստանի պետական մանկավարժական համալսարան",
-skillsLabel:"Իմ կարողությունները",
-skillsTitle:"Հմտություններ և լեզուներ",
-skills:"Մասնագիտական հմտություններ",
-sk1:"Վաճառք և բանակցություններ",
-sk2:"Հաճախորդի կարիքների բացահայտում",
-sk3:"Հաճախորդների հետ վստահելի կապ",
-sk4:"Սառը զանգեր",sk5:"Ապրանքի ներկայացում",
-sk6:"Առարկությունների մշակում",
-sk7:"Վարձակալության գործընթացի կազմակերպում",
-sk8:"Թիմային աշխատանք",
-qualities:"Անձնային որակներ",
-q1:"Շփվող",q2:"Պատասխանատու",q3:"Նախաձեռնող",
-q4:"Նպատակասլաց",q5:"Արագ սովորող",
+skillsTitle:"Հմտություններ և լեզուներ",skills:"Մասնագիտական հմտություններ",
+sk1:"Վաճառք և բանակցություններ",sk2:"Հաճախորդի կարիքների բացահայտում",
+sk3:"Հաճախորդների հետ վստահելի կապ",sk4:"Սառը զանգեր",
+sk5:"Ապրանքի ներկայացում",sk6:"Առարկությունների մշակում",
+sk7:"Վարձակալության գործընթացի կազմակերպում",sk8:"Թիմային աշխատանք",
+qualities:"Անձնային որակներ",q1:"Շփվող",q2:"Պատասխանատու",
+q3:"Նախաձեռնող",q4:"Նպատակասլաց",q5:"Արագ սովորող",
 languages:"Լեզուներ",armenian:"Հայերեն",native:"Մայրենի",
-english:"Անգլերեն",russian:"Ռուսերեն",
-getInTouch:"Կապ հաստատել",
+english:"Անգլերեն",russian:"Ռուսերեն",getInTouch:"Կապ հաստատել",
 contactTitle:"Եկեք կապ հաստատենք։",
 contactText:"Ուրախ կլինեմ քննարկել նոր հնարավորություններ։",
 footer:"Անձնական պորտֆոլիո"
 }
 };
-/* LANGUAGE SWITCH */
+
 function setLanguage(lang){
   document.documentElement.lang=lang;
   document.querySelectorAll("[data-i]").forEach(el=>{
     const key=el.dataset.i;
-    if(translations[lang][key]){
-      el.textContent=translations[lang][key];
-    }
+    if(translations[lang][key]) el.textContent=translations[lang][key];
   });
   document.getElementById("enBtn").classList.toggle("active",lang==="en");
   document.getElementById("hyBtn").classList.toggle("active",lang==="hy");
 }
-/* SCROLL ANIMATIONS */
-const observer = new IntersectionObserver((entries)=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add("visible");
-    }else{
-      entry.target.classList.remove("visible");
-    }
-  });
-},{
-  threshold:0.12,
-  rootMargin:"0px 0px -35px 0px"
-});
-document.querySelectorAll(".reveal").forEach(el=>{
-  observer.observe(el);
-});
-/* HERO ANIMATION ON FIRST LOAD */
-window.addEventListener("load",()=>{
-  document.querySelectorAll(".hero .reveal").forEach((el,index)=>{
-    setTimeout(()=>{
-      el.classList.add("visible");
-    },150+index*170);
-  });
-});
 </script>
 </body>
 </html>
